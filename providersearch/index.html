@@ -10,12 +10,12 @@
 <meta property="og:description" content="A password-protected project.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Clive Fernandes">
-<meta property="og:url" content="https://clivedesign.github.io/portfolio/providersearch/">
-<meta property="og:image" content="https://clivedesign.github.io/portfolio/assets/img/og.jpg">
+<meta property="og:url" content="https://clivedesign.github.io/providersearch/">
+<meta property="og:image" content="https://clivedesign.github.io/assets/img/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Home page of Clive Fernandes&#39;s design portfolio">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://clivedesign.github.io/portfolio/providersearch/">
+<link rel="canonical" href="https://clivedesign.github.io/providersearch/">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
@@ -65,7 +65,7 @@
   const params = new URLSearchParams(location.search);
   if (params.has('locked')) msg.textContent = 'Your session ended. Enter the password again to open the project.';
   if (!('serviceWorker' in navigator) || !('caches' in window)) {
-    msg.textContent = 'This browser can’t open the project here. Open clivedesign.github.io/portfolio/providersearch in Chrome, Safari, Edge or Firefox.';
+    msg.textContent = 'This browser can’t open the project here. Open clivedesign.github.io/providersearch in Chrome, Safari, Edge or Firefox.';
     msg.classList.add('bad'); root.querySelectorAll('input, button').forEach(n => { n.disabled = true; }); return;
   }
   const reg = navigator.serviceWorker.register('sw.js', { scope: './' }).catch(() => null);

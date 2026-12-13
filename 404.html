@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>/* This page is shown for any missing address, so links start from the site root: /portfolio/ on GitHub Pages, otherwise this file's folder. The stylesheet is written here too, so the browser never asks for it at the wrong address. */(function(){var p=location.pathname,i=p.indexOf('/portfolio/'),b=i>-1?p.slice(0,i+11):(/\/404\.html$/.test(p)?'./':'/');document.write('<base href="'+b+'"><link rel="stylesheet" href="assets/css/site.css">')})();</script>
+<script>/* Old addresses still work: anything under /portfolio/, and the old page names with hyphens, are sent to where those pages live now. Otherwise this page is shown for the missing address, so links start from the site root (or this file's folder in a preview). The stylesheet is written here too, so the browser never asks for it at the wrong address. */(function(){var p=location.pathname,q=p.replace(/^\/portfolio(?=\/|$)/,'')||'/';q=q.replace(/^\/provider-?search(?=\/|$)/i,'/providersearch');q=q.replace(/^(\/work\/(?:p\/)?)([\w-]+\.html)$/,function(m,a,f){return a+f.replace(/-/g,'')});if(q!==p){location.replace(q+location.search+location.hash);return}var b=/\/404\.html$/.test(p)?'./':'/';document.write('<base href="'+b+'"><link rel="stylesheet" href="assets/css/site.css">')})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found · Clive Fernandes</title>
 <meta name="description" content="This page doesn&#39;t exist.">
